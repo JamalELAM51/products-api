@@ -1,0 +1,20 @@
+{
+  "name": "products-api",
+  "version": "1.0.0",
+  "description": "API de produits DummyJSON avec Express, MongoDB et Redis",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/server.js",
+    "test": "node --env-file-if-exists=.env --test"
+  },
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.3.0",
+    "mongodb": "^7.10.1",
+    "redis": "^6.4.0"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=22.14"
+  }
+}
